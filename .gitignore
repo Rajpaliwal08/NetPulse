@@ -1,0 +1,18 @@
+# Local machine config — never commit
+local.properties
+
+# Android Studio files
+*.iml
+/.idea
+.DS_Store
+.kotlin/
+
+# Gradle build outputs
+.gradle
+/build
+**/build/
+/captures
+
+# Keystore files
+*.jks
+*.keystore
